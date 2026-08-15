@@ -1,0 +1,14 @@
+annotated-doc==0.0.5
+iniconfig==2.3.0
+markdown-it-py==4.2.0
+mdurl==0.1.2
+packaging==26.3
+pluggy==1.6.0
+prompt_toolkit==3.0.53
+Pygments==2.20.0
+pytest==9.1.1
+questionary==2.1.1
+rich==15.0.0
+shellingham==1.5.4
+typer==0.27.1
+wcwidth==0.8.2

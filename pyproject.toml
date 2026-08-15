@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deskcanvas"
+version = "0.1.0"
+description = "A visual designer and aesthetic layout engine for macOS Desktop folders and icons"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "DeskCanvas Team" }]
+keywords = ["macos", "desktop", "finder", "layout", "aesthetic", "cli", "art"]
+dependencies = [
+    "typer>=0.12.0",
+    "rich>=13.0.0",
+    "questionary>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+deskcanvas = "deskcanvas.cli.main:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["deskcanvas*"]
